@@ -1,7 +1,7 @@
 import { Message } from '../app/types';
 
 export const rece = (): Message => ({
-  header: '日本橋/イタリアン <span class="font-rubik">race</span>',
+  header: '日本橋/イタリアン <span class="font-rubik">rece</span>（リーチェ）',
   subHeader: 'ソムリエがいるイタリアン。',
   message:
     '最初のひとくちから最後のひとくちまで驚きと感動を与える、原点回帰の王道イタリアン。 イタリア政府公認店で腕をふるったシェフと、ソムリエが織りなす至福のひとときをお楽しみください。',
@@ -16,7 +16,7 @@ export const rece = (): Message => ({
     },
     {
       icon: 'moon',
-      value: 'ディナー　17:30〜23:30',
+      value: 'ディナーの営業時間は下記の店舗情報・予約ページをご確認ください。',
     },
     {
       icon: 'lock-closed',
@@ -29,7 +29,7 @@ export const rece = (): Message => ({
     {
       icon: 'bookmark',
       value:
-        '<a href="https://rece-nihombashi.com/" target="_blank">rece-nihombashi.com</a>',
+        '<a href="https://tabelog.com/tokyo/A1302/A130202/13230206/" target="_blank" rel="noopener">rece（リーチェ）の店舗情報・予約（食べログ）</a>',
     },
   ],
 });
