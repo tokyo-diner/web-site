@@ -1,0 +1,21 @@
+name = "tokyo-diner-site"
+main = "./dist/diner/markdown-worker.mjs"
+compatibility_date = "2026-09-01"
+workers_dev = true
+preview_urls = true
+
+[[routes]]
+pattern = "tokyo-diner.co.jp"
+custom_domain = true
+
+[assets]
+binding = "ASSETS"
+directory = "./dist/diner/browser"
+run_worker_first = ["/*", "!/*.js", "!/*.css", "!/*.woff2", "!/*.png", "!/*.jpg", "!/*.jpeg", "!/*.webp", "!/*.avif", "!/*.svg", "!/*.ico"]
+not_found_handling = "single-page-application"
+
+[env.preview]
+name = "tokyo-diner-site-preview"
+routes = []
+workers_dev = true
+preview_urls = true
