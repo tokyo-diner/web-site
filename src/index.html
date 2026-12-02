@@ -20,6 +20,53 @@
       href="https://fonts.googleapis.com/css?family=M+PLUS+1p"
       rel="stylesheet"
     />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://tokyo-diner.co.jp/#organization",
+            "name": "株式会社東京ダイナー",
+            "url": "https://tokyo-diner.co.jp/"
+          },
+          {
+            "@type": "Restaurant",
+            "@id": "https://tokyo-diner.co.jp/#rece",
+            "name": "rece（リーチェ）",
+            "servesCuisine": "イタリアン",
+            "telephone": "03-6875-0791",
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "JP",
+              "addressRegion": "東京都",
+              "addressLocality": "中央区",
+              "streetAddress": "日本橋2-16-3 ブリリアンビル 1F"
+            },
+            "parentOrganization": {
+              "@id": "https://tokyo-diner.co.jp/#organization"
+            }
+          },
+          {
+            "@type": "Restaurant",
+            "@id": "https://tokyo-diner.co.jp/#ckj",
+            "name": "CKJ",
+            "servesCuisine": "中華",
+            "telephone": "070-8969-2128",
+            "address": {
+              "@type": "PostalAddress",
+              "addressCountry": "JP",
+              "addressRegion": "東京都",
+              "addressLocality": "渋谷区",
+              "streetAddress": "広尾1-1-36 PASEO恵比寿 3F"
+            },
+            "parentOrganization": {
+              "@id": "https://tokyo-diner.co.jp/#organization"
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
     <app-root></app-root>
